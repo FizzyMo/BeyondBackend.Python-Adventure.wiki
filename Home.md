@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/a039ce3a-a652-4d0a-be3e-b0ee4b55c83c" alt="Header" />
 </div>
 
-<h1 align="center">Wiki Title</h1>
+<h1 align="center">A League of Legends Interactive Narrative Project</h1>
 
  ## Wiki Overview
 
