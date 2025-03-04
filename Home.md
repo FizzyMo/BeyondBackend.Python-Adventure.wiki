@@ -11,7 +11,6 @@
 * [Introduction](#introduction)
 	* [Project Essence](#project-essence)
 		* [Characters](#characters)
-		* [Demo Videos](#demo-videos)
 	* [Narrative Design Philosophy](#narrative-design-philosophy)
 * [Tutorials](#tutorials)
 	* [Title of tutorial](#title-of-tutorial)
